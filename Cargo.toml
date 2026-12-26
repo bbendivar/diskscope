@@ -1,0 +1,44 @@
+[package]
+name = "diskscope"
+version = "0.1.0"
+edition = "2024"
+description = "Fast disk space analyzer for Windows"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/bbendivar/diskscope"
+default-run = "diskscope"
+keywords = ["disk", "tui", "windows", "duplicates"]
+categories = ["command-line-utilities", "filesystem"]
+
+[dependencies]
+blake3 = "1.8.9"
+clap = { version = "4.6.10", features = ["derive"] }
+crossterm = "0.29.0"
+csv = "1.4.0"
+eframe = { version = "0.38.1", default-features = false, features = ["default_fonts", "glow"] }
+ratatui = "0.30.2"
+rayon = "1.12.0"
+rfd = "0.18.0"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Globalization",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Console",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_UI_Shell",
+] }
+
+[dev-dependencies]
+tempfile = "3.27.0"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
+
+[build-dependencies]
+winresource = "0.1.34"
