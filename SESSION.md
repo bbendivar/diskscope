@@ -6,7 +6,8 @@ Last updated: 2026-12-27
 
 Version 0.1.0 has every feature of the original brief, plus a desktop program
 (`diskscope-gui.exe`), which is the main interface. The code is at
-https://github.com/bbendivar/diskscope. There is no release with ready-made programs yet.
+https://github.com/bbendivar/diskscope. To publish a version, set it in
+`Cargo.toml` and push a tag such as `v0.1.0`; GitHub tests, builds and uploads the zip.
 
 ## Verified on Windows 11
 

@@ -15,7 +15,7 @@
 - Count hard-linked files once in scan totals
 - Read the NTFS master file table directly for faster scans (needs administrator rights)
 - Compare two exported reports to see what grew
-- Continuous integration and signed releases
+- Signed releases
 
 ## Not planned
 

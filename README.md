@@ -35,8 +35,26 @@ DiskScope removes nothing on its own, and it sends nothing over the network.
 
 ## Get started
 
-There is no ready-made download yet, so build it once. You need
-[stable Rust](https://rustup.rs) and the Visual Studio C++ build tools.
+1. **[Download DiskScope](https://github.com/bbendivar/diskscope/releases/latest/download/diskscope-windows-x64.zip)** (zip, 64-bit Windows).
+2. Extract the zip anywhere.
+3. Run `diskscope-gui.exe`.
+
+It needs no installer, runtime or administrator rights. The programs are not signed,
+so Windows may warn about an unknown publisher.
+
+| File | Use |
+| --- | --- |
+| `diskscope-gui.exe` | Desktop program with a window. Start here. |
+| `diskscope.exe` | Command line and terminal interface. |
+
+The desktop program needs a graphics driver with OpenGL 2.0 or later. Without
+administrator rights some system folders cannot be read; they are listed as errors.
+
+<details>
+<summary><b>Build it yourself</b></summary>
+
+You need [stable Rust](https://rustup.rs) and the Visual Studio C++ build tools. The
+programs end up in `target\release`.
 
 ```
 git clone https://github.com/bbendivar/diskscope.git
@@ -44,16 +62,7 @@ cd diskscope
 cargo build --release
 ```
 
-You find two programs in `target\release`:
-
-| File | Use |
-| --- | --- |
-| `diskscope-gui.exe` | Desktop program with a window. Start here. |
-| `diskscope.exe` | Command line and terminal interface. |
-
-Copy them anywhere; they need no installer, runtime or administrator rights. The
-desktop program needs a graphics driver with OpenGL 2.0 or later. Without
-administrator rights some system folders cannot be read; they are listed as errors.
+</details>
 
 ## Desktop program
 

@@ -33,8 +33,18 @@ DiskScope kendiliğinden hiçbir şey silmez ve ağ üzerinden veri göndermez.
 
 ## Kurulum
 
-Şimdilik hazır indirme yok, programı bir kez derlemen gerekiyor. Bunun için
-[Rust](https://rustup.rs) ve Visual Studio C++ derleme araçları lazım.
+1. **[DiskScope'u indir](https://github.com/bbendivar/diskscope/releases/latest/download/diskscope-windows-x64.zip)** (zip, 64 bit Windows).
+2. Zip'i istediğin klasöre çıkar.
+3. `diskscope-gui.exe` programını çalıştır.
+
+Kurulum veya yönetici izni istemez. Program imzalı olmadığı için Windows
+"bilinmeyen yayıncı" uyarısı gösterebilir.
+
+<details>
+<summary><b>Kendin derlemek istersen</b></summary>
+
+[Rust](https://rustup.rs) ve Visual Studio C++ derleme araçları gerekir. Programlar
+`target\release` klasöründe oluşur.
 
 ```
 git clone https://github.com/bbendivar/diskscope.git
@@ -42,8 +52,7 @@ cd diskscope
 cargo build --release
 ```
 
-Program `target\release\diskscope-gui.exe` dosyasıdır. İstediğin yere kopyalayıp
-çalıştırabilirsin; kurulum veya yönetici izni istemez.
+</details>
 
 ## Kullanım
 
